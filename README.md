@@ -11,9 +11,14 @@ Spring Boot, JPA, Lombok, and PostgreSQL.
 
 A comprehensive clinic management system built with Spring Boot that uses **DTOs (Data Transfer Objects)** for clean separation between database entities and API responses. The system supports doctors, patients, appointments, and location hierarchy management.
 
+## Entity-Relationship (ER) Diagram
+
+![ERD](ERDiagram.png)
+
 ## Architecture
 
 ### Clean Architecture Layers
+
 
 ```
 ┌─────────────────────────────────────┐
@@ -450,6 +455,7 @@ clinic-system/
 ```
 
 ---
+
 
 
 
