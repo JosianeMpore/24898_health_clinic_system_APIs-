@@ -1,8 +1,17 @@
+##  Name: Mumporeze Josiane
+##  Id:24898
+
+
+
+Spring Boot, JPA, Lombok, and PostgreSQL.
+
+
+
 # Clinic Management System - Spring Boot
 
 A comprehensive clinic management system built with Spring Boot that uses **DTOs (Data Transfer Objects)** for clean separation between database entities and API responses. The system supports doctors, patients, appointments, and location hierarchy management.
 
-## 🏗️ Architecture
+## Architecture
 
 ### Clean Architecture Layers
 
@@ -27,7 +36,7 @@ A comprehensive clinic management system built with Spring Boot that uses **DTOs
 
 ---
 
-## 📦 Entity Relationships
+##  Entity Relationships
 
 ```
 Person ──┬──> Village ──> Cell ──> Sector ──> District ──> Province
@@ -45,7 +54,7 @@ Person ──┬──> Village ──> Cell ──> Sector ──> District ─
 
 ---
 
-## 🎯 DTOs Structure
+##  DTOs Structure
 
 ### 1. **DoctorDTO**
 Full doctor information with appointments and address.
@@ -100,7 +109,7 @@ Patient information with age calculation, location, and appointments.
   "dob": "1993-05-15",
   "gender": "Female",
   "phone": "+250788654321",
-  "email": "patient@example.com",
+  "email": "patient@gmail.com",
   "location": { /* full location hierarchy */ },
   "appointments": [
     {
@@ -320,7 +329,7 @@ http://localhost:8080/api/appointments
 
 ---
 
-## 📊 Database Schema Highlights
+##  Database Schema Highlights
 
 ### Key Tables
 - `doctors` (id, name, specialization, phone, email, person_id)
@@ -336,7 +345,7 @@ http://localhost:8080/api/appointments
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. **No @JsonIgnore Required**
 Entities are never exposed, so no need for `@JsonIgnore` annotations. All circular reference issues are handled via DTOs.
@@ -412,7 +421,7 @@ curl -X POST http://localhost:8080/api/appointments \
 
 ---
 
-## 🎯 Project Structure
+##  Project Structure
 
 ```
 clinic-system/
@@ -442,12 +451,6 @@ clinic-system/
 
 ---
 
-## 📄 License
 
-This project is for educational purposes.
 
----
 
-## 👥 Contributors
-
-Built with Spring Boot, JPA, Lombok, and MySQL/PostgreSQL.
